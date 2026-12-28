@@ -1,0 +1,2 @@
+fold,training_samples,validation_samples,epochs_requested,validation_MAE,validation_RMSE,validation_R2
+0,3314,367,2,0.5738273963778805,1.1641876652126655,0.43232236860072326
